@@ -13,7 +13,7 @@ if (!defined('ABSPATH')) exit;
 
 function show_plain_shortlink_in_editor($post)
 {
-	if ($post->post_type !== 'post' || $post->post_type !== 'product') return;
+	if ($post->post_type !== 'post' && $post->post_type !== 'product') return;
 
 	$shortlink = home_url('?p=' . $post->ID);
 ?>
